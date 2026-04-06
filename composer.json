@@ -1,25 +1,25 @@
 {
-    "name": "dorsetdigital/silverstripe-tawkto",
-    "description": "Simple add-on to enable tawk.to chat on your site",
-    "type": "silverstripe-vendormodule",
-    "license": "BSD-3-Clause",
-    "keywords": [
-        "silverstripe",
-        "support",
-        "chat"
-    ],
-    "authors": [
-        {
-            "name": "Tim Burt - Dorset Digital Ltd",
-            "email": "tim@dorset-digital.net"
-        }
-    ],
-    "require": {
-        "silverstripe/recipe-cms": "^4"
-    },
-    "autoload": {
-        "psr-4": {
-            "DorsetDigital\\TawkTo\\": "src/"
-        }
+  "name": "dorsetdigital/silverstripe-tawkto",
+  "description": "Simple add-on to enable tawk.to chat on your site",
+  "type": "silverstripe-vendormodule",
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "silverstripe",
+    "support",
+    "chat"
+  ],
+  "authors": [
+    {
+      "name": "Tim Burt - Dorset Digital Ltd",
+      "email": "tim@dorset-digital.net"
     }
+  ],
+  "require": {
+    "silverstripe/recipe-cms": "^4"
+  },
+  "autoload": {
+    "psr-4": {
+      "DorsetDigital\\TawkTo\\": "src/"
+    }
+  }
 }
